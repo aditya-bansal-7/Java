@@ -22,6 +22,7 @@
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/aditya-bansal-7/Java/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aditya-bansal-7/Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/aditya-bansal-7/Java/tree/master/1673-find-the-most-competitive-subsequence) |
+| [2456-most-popular-video-creator](https://github.com/aditya-bansal-7/Java/tree/master/2456-most-popular-video-creator) |
 | [2506-count-pairs-of-similar-strings](https://github.com/aditya-bansal-7/Java/tree/master/2506-count-pairs-of-similar-strings) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/aditya-bansal-7/Java/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/aditya-bansal-7/Java/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -37,6 +38,7 @@
 | [1027-longest-arithmetic-subsequence](https://github.com/aditya-bansal-7/Java/tree/master/1027-longest-arithmetic-subsequence) |
 | [1169-invalid-transactions](https://github.com/aditya-bansal-7/Java/tree/master/1169-invalid-transactions) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aditya-bansal-7/Java/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
+| [2456-most-popular-video-creator](https://github.com/aditya-bansal-7/Java/tree/master/2456-most-popular-video-creator) |
 | [2506-count-pairs-of-similar-strings](https://github.com/aditya-bansal-7/Java/tree/master/2506-count-pairs-of-similar-strings) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/aditya-bansal-7/Java/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Divide and Conquer
@@ -142,6 +144,7 @@
 | [0646-maximum-length-of-pair-chain](https://github.com/aditya-bansal-7/Java/tree/master/0646-maximum-length-of-pair-chain) |
 | [1169-invalid-transactions](https://github.com/aditya-bansal-7/Java/tree/master/1169-invalid-transactions) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aditya-bansal-7/Java/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
+| [2456-most-popular-video-creator](https://github.com/aditya-bansal-7/Java/tree/master/2456-most-popular-video-creator) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/aditya-bansal-7/Java/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aditya-bansal-7/Java/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Simulation
@@ -188,6 +191,7 @@
 |  |
 | ------- |
 | [0480-sliding-window-median](https://github.com/aditya-bansal-7/Java/tree/master/0480-sliding-window-median) |
+| [2456-most-popular-video-creator](https://github.com/aditya-bansal-7/Java/tree/master/2456-most-popular-video-creator) |
 ## Binary Search
 |  |
 | ------- |
@@ -197,6 +201,7 @@
 | ------- |
 | [1169-invalid-transactions](https://github.com/aditya-bansal-7/Java/tree/master/1169-invalid-transactions) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aditya-bansal-7/Java/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
+| [2456-most-popular-video-creator](https://github.com/aditya-bansal-7/Java/tree/master/2456-most-popular-video-creator) |
 | [2506-count-pairs-of-similar-strings](https://github.com/aditya-bansal-7/Java/tree/master/2506-count-pairs-of-similar-strings) |
 ## Recursion
 |  |
