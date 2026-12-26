@@ -22,6 +22,7 @@
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/aditya-bansal-7/Java/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/aditya-bansal-7/Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/aditya-bansal-7/Java/tree/master/1673-find-the-most-competitive-subsequence) |
+| [2105-watering-plants-ii](https://github.com/aditya-bansal-7/Java/tree/master/2105-watering-plants-ii) |
 | [2456-most-popular-video-creator](https://github.com/aditya-bansal-7/Java/tree/master/2456-most-popular-video-creator) |
 | [2506-count-pairs-of-similar-strings](https://github.com/aditya-bansal-7/Java/tree/master/2506-count-pairs-of-similar-strings) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/aditya-bansal-7/Java/tree/master/2943-maximize-area-of-square-hole-in-grid) |
@@ -134,6 +135,7 @@
 | [0016-3sum-closest](https://github.com/aditya-bansal-7/Java/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/aditya-bansal-7/Java/tree/master/0018-4sum) |
 | [0202-happy-number](https://github.com/aditya-bansal-7/Java/tree/master/0202-happy-number) |
+| [2105-watering-plants-ii](https://github.com/aditya-bansal-7/Java/tree/master/2105-watering-plants-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aditya-bansal-7/Java/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Sorting
 |  |
@@ -150,6 +152,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2105-watering-plants-ii](https://github.com/aditya-bansal-7/Java/tree/master/2105-watering-plants-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aditya-bansal-7/Java/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
 |  |
