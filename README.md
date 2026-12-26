@@ -200,6 +200,7 @@
 |  |
 | ------- |
 | [1169-invalid-transactions](https://github.com/aditya-bansal-7/Java/tree/master/1169-invalid-transactions) |
+| [1556-thousand-separator](https://github.com/aditya-bansal-7/Java/tree/master/1556-thousand-separator) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aditya-bansal-7/Java/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [2456-most-popular-video-creator](https://github.com/aditya-bansal-7/Java/tree/master/2456-most-popular-video-creator) |
 | [2506-count-pairs-of-similar-strings](https://github.com/aditya-bansal-7/Java/tree/master/2506-count-pairs-of-similar-strings) |
