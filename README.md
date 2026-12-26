@@ -11,6 +11,7 @@
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/aditya-bansal-7/Java/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/aditya-bansal-7/Java/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0304-range-sum-query-2d-immutable](https://github.com/aditya-bansal-7/Java/tree/master/0304-range-sum-query-2d-immutable) |
+| [0396-rotate-function](https://github.com/aditya-bansal-7/Java/tree/master/0396-rotate-function) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/aditya-bansal-7/Java/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0480-sliding-window-median](https://github.com/aditya-bansal-7/Java/tree/master/0480-sliding-window-median) |
 | [0546-remove-boxes](https://github.com/aditya-bansal-7/Java/tree/master/0546-remove-boxes) |
@@ -75,6 +76,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/aditya-bansal-7/Java/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0233-number-of-digit-one](https://github.com/aditya-bansal-7/Java/tree/master/0233-number-of-digit-one) |
 | [0337-house-robber-iii](https://github.com/aditya-bansal-7/Java/tree/master/0337-house-robber-iii) |
+| [0396-rotate-function](https://github.com/aditya-bansal-7/Java/tree/master/0396-rotate-function) |
 | [0546-remove-boxes](https://github.com/aditya-bansal-7/Java/tree/master/0546-remove-boxes) |
 | [0646-maximum-length-of-pair-chain](https://github.com/aditya-bansal-7/Java/tree/master/0646-maximum-length-of-pair-chain) |
 | [0740-delete-and-earn](https://github.com/aditya-bansal-7/Java/tree/master/0740-delete-and-earn) |
@@ -126,6 +128,7 @@
 | ------- |
 | [0202-happy-number](https://github.com/aditya-bansal-7/Java/tree/master/0202-happy-number) |
 | [0233-number-of-digit-one](https://github.com/aditya-bansal-7/Java/tree/master/0233-number-of-digit-one) |
+| [0396-rotate-function](https://github.com/aditya-bansal-7/Java/tree/master/0396-rotate-function) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/aditya-bansal-7/Java/tree/master/1344-angle-between-hands-of-a-clock) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/aditya-bansal-7/Java/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aditya-bansal-7/Java/tree/master/3867-sum-of-gcd-of-formed-pairs) |
