@@ -28,6 +28,7 @@
 | [2506-count-pairs-of-similar-strings](https://github.com/aditya-bansal-7/Java/tree/master/2506-count-pairs-of-similar-strings) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/aditya-bansal-7/Java/tree/master/2943-maximize-area-of-square-hole-in-grid) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/aditya-bansal-7/Java/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3861-minimum-capacity-box](https://github.com/aditya-bansal-7/Java/tree/master/3861-minimum-capacity-box) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aditya-bansal-7/Java/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Hash Table
 |  |
