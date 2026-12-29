@@ -149,6 +149,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/aditya-bansal-7/Java/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0646-maximum-length-of-pair-chain](https://github.com/aditya-bansal-7/Java/tree/master/0646-maximum-length-of-pair-chain) |
 | [1169-invalid-transactions](https://github.com/aditya-bansal-7/Java/tree/master/1169-invalid-transactions) |
+| [1451-rearrange-words-in-a-sentence](https://github.com/aditya-bansal-7/Java/tree/master/1451-rearrange-words-in-a-sentence) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aditya-bansal-7/Java/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [2456-most-popular-video-creator](https://github.com/aditya-bansal-7/Java/tree/master/2456-most-popular-video-creator) |
 | [2943-maximize-area-of-square-hole-in-grid](https://github.com/aditya-bansal-7/Java/tree/master/2943-maximize-area-of-square-hole-in-grid) |
@@ -207,6 +208,7 @@
 |  |
 | ------- |
 | [1169-invalid-transactions](https://github.com/aditya-bansal-7/Java/tree/master/1169-invalid-transactions) |
+| [1451-rearrange-words-in-a-sentence](https://github.com/aditya-bansal-7/Java/tree/master/1451-rearrange-words-in-a-sentence) |
 | [1556-thousand-separator](https://github.com/aditya-bansal-7/Java/tree/master/1556-thousand-separator) |
 | [1647-minimum-deletions-to-make-character-frequencies-unique](https://github.com/aditya-bansal-7/Java/tree/master/1647-minimum-deletions-to-make-character-frequencies-unique) |
 | [2456-most-popular-video-creator](https://github.com/aditya-bansal-7/Java/tree/master/2456-most-popular-video-creator) |
